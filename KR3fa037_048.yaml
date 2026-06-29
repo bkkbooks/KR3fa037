@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/48
+seq: 48
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 恆星赤道經緯度表十二卷二十八月五星相距恆星經緯度表卷二十九天漢黃道經緯度表一卷三十天漢黃道經緯并表二卷三十一天漢赤道經緯度表一卷三十二天漢赤道經緯度表二
+  hash: sha256:9062e02980d9cbc22e9478a92edeb2bde01b74f36c44fc9d0b3ad93558bbb884
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:970f740409837ba7891bb8c54981d71cb3878a216d7ad90be16847d0cce42aab

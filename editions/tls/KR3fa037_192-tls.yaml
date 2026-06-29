@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/192
+seq: 192
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 牛宿六數交加宿號牛正中為距斗東求南三北二皆攢聚羅堰三星宿左修堰南四顆是天田九坎田形近地邊牛北椣三翹一者天桴象與右旗牽右旗曲折界齊東河鼓斜三左畔沖北列左旗形亦曲旗皆九數鼓居中天紀迤東天棓南星名織女數為三漸台四址中山左輦道台東五數參
+  hash: sha256:3962fdc60192ccbd514ee8ab92ae48a2e970d43302c4902289714955b201829f
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:3a3d0adeaf4f3f9a604ec278588c4e15ac83f887256f9dfeeea1e04961e1af77

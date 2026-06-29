@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/174
+seq: 174
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 氐宿圖氐宿氐宿斜欹四角端正西為距亢東看亢池大角微南四帝席三星角北觀梗河三數席之東一顆招搖斗柄沖天輻兩星當氐下陳畫三數輻四業騎宮十箇十箇頓騎陳將軍駐一驂車騎三星臨地近巴南天乳氐東探
+  hash: sha256:d1b446ff206a799b395c4c192d929c5f70e81fc0bbad0248479882ba1dcbe4eb
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:95c6c7a4ada0e1004cce6f7fb40d8ba649a0a1ad69f8a0f4b29941f895bb9b99

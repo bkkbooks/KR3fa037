@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/64
+seq: 64
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 有座可稽無難按數詳推或考測有未周必畧之而錄舊乃詳註某座幾星今少幾星則其為隱也必矣復考今之實測較之儀象考成則復隱七星而又多增一百六十三星姑置五等以下者為彼測時因星體渺微畧而未計如車府之東天陰之西天苑之南弧矢之北以及太微垣左尾宿以內皆有新增四等之星非彼測時所能畧去者其為今之多見也明矣至近南極諸星則由西人往測而得中法無從考驗若漢之張衡所謂微星之數尤有一千五百二十葢由易策而擬及者則又不足考也
+  hash: sha256:2c6b803b3b5a7bac35a097df3c30abda4faca49d38aaffb31bbfe980bd6ac8cf
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:1372f8734e01b35cba0a7259145b5e95258161b230873d056cf0d44ea23bec4d

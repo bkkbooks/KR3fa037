@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/194
+seq: 194
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 女宿圖
+  hash: sha256:cebacc7f813325ed9fc06d39062922ceaf2970ffa0f750f94926383758ac7c3e
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:6666b68cd0a96860c632b4c6fb99d62ac9de9571ac84e0c74d9980c7072b5eea

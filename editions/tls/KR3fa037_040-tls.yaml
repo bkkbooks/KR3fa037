@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽天監博士臣周有慶副收掌欽天監食俸天文生臣周鴻賓欽天監食糧天文生臣陳希良推算欽天監五官監候臣張榮第欽天監博士臣古祥鳳欽天監博士臣郭照墉欽天監食俸天文生臣杜春融欽天監食俸天文生臣李璋欽天監食俸天文生臣陳希齡欽天監漢軍天文生臣裕瑞欽天監蒙古天文生國子監算學教習臣約奎欽天監食糧天文生國子監算學分教臣王奎照
+  hash: sha256:9d6bab175385a52412c684409debedfc8fb133ac4c42e67c44b61e48c9d04f03
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:b9690fcfec99d759d490a11b915279f8eacf9416993c9270689a40a701277160

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/164
+seq: 164
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天市垣圖
+  hash: sha256:df99402e9037cb61ee9f7778b31506790b39f8d660870704039089c27a765fc6
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:8d33b800877d9000d75bf93ef50eac213ea6dbf773a607a93e78f6a1f1c23c64

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/257
+seq: 257
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 張宿軒轅南徂宿名張天相之前近處望星宿略東堪志認張為六數象須詳兩珠左右各分牽中有斜方四略偏方際西星應作距東鄰翼宿式相連
+  hash: sha256:8100f4d6ba36c3dff88ff6fcc0457ae52a84988577d3f5cb3b489b14fdc963db
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:a375eeda8738adc1e65838e47e7f79b64556741ac6fd702e5855a69e13744750

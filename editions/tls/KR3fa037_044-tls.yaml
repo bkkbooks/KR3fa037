@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/44
+seq: 44
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 恒星黃道經緯度表六卷十恒星黃道經緯度表七卷十一恒星黃道經緯度表八卷十二恒星黃道經緯度表九卷十三恒星黃道經緯度表十卷十四恒星黃道經緯度表十一卷十五恒星黃道經緯度表十二卷十六恒星赤道經緯度表一卷十七恒星赤道經緯度表二卷十八
+  hash: sha256:ffca8391b48305bb8cb126e2c63b49c182d16263d4617754d94c281e122f90a0
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:d9f2c27c107706cb89be61aca15c51e6ca1c2f5271e1094f655cba2425e7041a

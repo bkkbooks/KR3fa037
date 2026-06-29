@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/241
+seq: 241
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 弧矢迤西兩箇孫子星再右丈人尊屎南左右星皆二一老人星向莫論
+  hash: sha256:38d1a3d655ca69c1b72b480198a349841e168f4842e8cdb09d847bf3973181d8
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:9d607cb5ca182b0ce5cd3516281e3ba9a6abd67ea79df002faee4fb7f69c1be6

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/225
+seq: 225
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 畢宿天廩迤東畢宿歌距當東北八星岐天街兩顆微居右附耳微東一數隨畢南天節八星彰左列參旗九數揚旗北天高星四顆北瞻六數是諸王諸王再北五車乘內有天潢五數仍三數咸池微後載西三東六柱分承參旗南向九斿援旗左天關列一藩斿右九州殊口六苑南當地是天園
+  hash: sha256:e1c8cd11c0a15e8a725d08403fd7143864b25e2113286f20c52d98b010856deb
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:fdcd288b77661edca03d38ab6fe2061b439be87fc96815352ad4ea5a1b592e3e

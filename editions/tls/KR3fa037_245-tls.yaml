@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/245
+seq: 245
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鬼宿水位迤東鬼宿停西南為距四方形積尸一氣中間聚北視微西四爟星鬼宿之前六外廚廚南天狗七星圖再南天社星應六天記居東止一珠
+  hash: sha256:58c534954b7c1a830d03ded88567302b9d259706fe579688813bdc2b07bbf22f
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:12541e3735f67c64657fa7df6d8efccd5d046814f7725b9e8c21acb6ff8979f0

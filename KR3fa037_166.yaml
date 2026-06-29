@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/166
+seq: 166
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天市垣下垣天市太微東列國園圍象著雄北有七人承宰次公南貫索九星充貫索迤東天棓南女牀一座數為三牀南天紀星連九垣上彎還向好參西衛韓星第一籌楚梁巴蜀及秦周次為鄭晉河間位再次河中右壁修寧東南海北迤燕東海徐星次第連吳越一星齊又北中山西次九河𨇠
+  hash: sha256:feb38f614bfae6649f64b38d741d0b147b3aa27e439ce964bff4170dee3e3569
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:36362267c4f581581c2e6edc027b485f194ddbca4773d3b2967c750bf62f5461

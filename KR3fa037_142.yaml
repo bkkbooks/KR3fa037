@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/142
+seq: 142
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 赤道南北星圖
+  hash: sha256:44c357ef5af84d5d20d325c69757a895566c1f668e7c3bfc3c53dba4a8167a7b
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:ceb95cbbc9c31b877c9256fa48b7e7830a455702ee3b70b59cbeacafa7be3896

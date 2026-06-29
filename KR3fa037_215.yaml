@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/215
+seq: 215
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 奎宿十六星聯莫擬形壁東奎宿象晶熒南西三顆中為距南列微平七外屏軍南門傍宿之巔閣道東翹六數連翹接遠通傳舍北適當華蓋略東偏閣道螣蛇兩界中王良五數舍南充策依良北星惟一附路良南數亦同八魁微北向東探鈇鑕迤西位好參天溷四星屏下置土司空又溷之南
+  hash: sha256:d9c2dbee9399761a27d729830baea117d58f0d0ffd0e21c09050d5da7d4fdf6c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:a280df379a5e4ae7fd50b1f9a0a087fe9499a8fbf0d11deb4d309157f794bd64

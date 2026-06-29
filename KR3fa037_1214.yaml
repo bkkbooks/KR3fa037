@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/1214
+seq: 1214
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定儀象考成績編卷二十五恒星赤道經緯度表十赤道壽星宮附黃道經緯度附赤道經緯歲差
+  hash: sha256:33eda16cf8dd3622f4b8e7f6f8b0111c16c79daa5111d44fc7c0db8f67ca3d8e
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:85fa424969bced3f8fda708d7d47f18d76327e6de35c08b587be159072f220ea

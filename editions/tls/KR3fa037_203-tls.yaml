@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/203
+seq: 203
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 危宿圖危宿危宿彎三祿左屏折中東企距南星南迤葢屋星連二墳墓居東四渺冥危北人星畧向西天津南左四星梄臼當人北東迤四杵立三星臼上提天津東北七星勾車府為名杵北修造父五星車府北北瞻九數是天鉤葢屋微東墳墓前虛梁四數向東偏天錢五箇離瑜左哭泣迤南敗臼邊
+  hash: sha256:28b4d4bcb7032a8c50cfa795b9f07be86fc917a7dd5684ca6f3dda98ba3e97a3
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:cee43190cf065663a6b531f76eb622befe5a869359e129db9e3479bea2ab1cb3

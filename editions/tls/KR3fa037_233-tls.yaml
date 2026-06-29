@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/233
+seq: 233
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 參宿觜南參宿七星昭距在中東自古標中下伐星三顆具西南玉井四星僑宿南軍井四西偏前列屏星厠右邊屏左厠星為四數一星名屎厠之前
+  hash: sha256:e5f5903ad5464609f32167a7d31836edd1b11c55579964c8043ac2e0f12a1c94
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:b16d2300d0c7ec0d7d7f7a4f086108578d49f6edb53c1602efee3ccf6e685163

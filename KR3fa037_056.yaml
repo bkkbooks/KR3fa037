@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/56
+seq: 56
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星經緯當黃道則有定規當赤道各分進退夫赤緯既有進退是恆星自有動移則東西之歲差非黃道而移而實為恆星東行也明矣
+  hash: sha256:b2787d3e9a029c2ce610e4f1981fd9e9079866746e41b0138873dbc941798cb0
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:77f6a2958145248abfcaa1c6a72421aa6327af105868523ec5a90192c0170494

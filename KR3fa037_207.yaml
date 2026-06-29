@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/207
+seq: 207
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 室宿危東上下兩珠瑩距亦南星室宿名雷電六星南向列土公吏二電西營離宮右四左雙珠室宿之巔六數敷旋繞螣蛇星草二北瞻造父略南紆天綱敗臼左隅連北落師門各一圓壘壁陳星聯十二虛梁哭泣各星前八魁左陳六星躋鈇鉞三星略向西四十五星三作隊羽林軍在陳南梄
+  hash: sha256:af2ea34258f233d7eb325ec90692761f42a73b360b63b7c763662250310b1a69
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:d26bd98f942a4d9114a0f6d8168febc42264517a2b54cb6f679655b07903f420

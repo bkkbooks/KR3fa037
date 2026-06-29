@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/253
+seq: 253
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 星宿圖星宿酒旗直下七星宮星宿為名距正中天相三星居宿左軒轅恰與上台沖軒轅十六象之旅御女還應附在前軒左內平猶近北四星正在勢西邊
+  hash: sha256:e48515207a716fa9d81187a42f9a1983a893ac559263937a3af7fda62af77c02
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:89b109078a00a65620b5499805b6f814da7b90f56b5079108d6d249f6d20e6a9

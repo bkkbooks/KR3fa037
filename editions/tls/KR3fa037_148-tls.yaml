@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/148
+seq: 148
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天漢全圖
+  hash: sha256:974e7218dd7e991c3a8cfddd31ee7738a62e46ea8d2467b192f4b2d9384e1630
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:83aa5aef8237bc6de7b69d3e0c19ba7052fa651bfbfb4c76c0cd09830cb1e9c8

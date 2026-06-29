@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/132
+seq: 132
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 宮右共七座二十九星外增五十七星柳宿柳宿八星外增十三星黃道赤道俱在午宮酒旗三星外增五星黃道赤道俱在午宮右共二座十一星外增十八星星宿星宿七星外增十五星黃道在巳午宮赤道在午宮天相三星外增十一星黃道赤道俱在巳宮軒轅十六星外增五十九星黃道在巳午未宮赤道在巳午宮御女一星附軒轅為一座黃道赤道俱在午宮內平四星外增十一星黃道在午宮赤道在巳午宮右共四座三十一星外增九十六星張宿張宿六星外增五星黃道在巳宮赤道在巳午宮右一座六星外增五星翼宿
+  hash: sha256:c0200a2bec23ea919d5220e1e5d2d416784bfa21ee6dabe357fd01b432307e0c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:e30baeb94a46dde58230964078e6981ee944b18fbd038ee86fed5e6a95a4fba1

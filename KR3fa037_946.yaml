@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/946
+seq: 946
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 恆星赤道經緯度表四赤道降婁宮附黃道經緯度附赤道經緯歲差
+  hash: sha256:8193c3515d05aa1bfb2e83f77158be7507a9986d7004cd7f9fa6fa9e2e3b9cb0
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:c6507ffc8fea56a76a11c477662b7ff0c0a671db8aa72fde910038645838b672

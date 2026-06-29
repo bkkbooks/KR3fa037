@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/158
+seq: 158
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太微垣圖
+  hash: sha256:bee1ca751cbbf2833536b901fd141c825e732cb2d02d159cece413dd4d695de0
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:18498d0cb0113333d583f91a82c7fb3816e84672b8970f1194a3d5966d4ab63e

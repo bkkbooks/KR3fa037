@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/1524
+seq: 1524
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定儀象考成績編卷三十天漢黃道經緯度表二黃道南天漢界度
+  hash: sha256:886cf2f2ebd5aa5e930c14b76e01c76cbccaa1e80fc8a8fe4038ef0d78ff3a8a
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:d94b2cec0951fdf1c8f4cf4e8248434e7bfa3d2d71d56495668d6b6ca208c479

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/249
+seq: 249
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 柳宿外廚北近鬼之前兩界之中略左偏距是西星名柳宿向南勾曲八星連鬼宿之東列酒旗向當柳宿北東基軒轅略右須詳認旗是三星向左披
+  hash: sha256:f0895fafddd44615d1331b9453ed83d44a002880295e0da5b3ca771384b4a52c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:06ca99b70063ddc343757738589f388a8b14ec1f08f8d1cea906e629a59cb237

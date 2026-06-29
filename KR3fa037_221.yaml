@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/221
+seq: 221
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 昴宿圖昴宿胃東昴宿七星臨距亦當西向下尋西一天阿東一月西南五數是天陰天囷天庾兩廂中芻藁交加六數充天苑環營星十六天囷南畔藁之東卷舌星當昴北緘曲勾六數隱天讒舌東月北斜方者礪石為石四數函
+  hash: sha256:dc2872b9083b70c949c2457a293ec7a6b9b6df9f2fc98f4b24269f4bfab954e4
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:c1f181f96983a5fbc31fd7c7d92f28f02f4c57a4fe2998e93ce6fbe38c4e5872

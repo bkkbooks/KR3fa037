@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/88
+seq: 88
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 測恒星黃亦道經緯度列表並紀各星座總數實歷黃赤道各宮以備檢查云
+  hash: sha256:75613bf4ff9a3a2def910bd908460a6a3b7001edde87ed1ef8eee2835feed2fb
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:7601a8450241af2b962c431239a415ecce1246a18e9962de2c6d6bb9fe132e20

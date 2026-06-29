@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/263
+seq: 263
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 軫宿圖軫宿太微垣下四星留軫宿為名翼左求西北一星詳認距翼南軫右七青邱軫為方式象宜參內附長沙一粒含轄共兩星分左右左依東北石西南
+  hash: sha256:a47db246f8ba14b5d3ff4aa7769a4cd52a461971d2f6125591fd69ac355f7bc2
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:8c48c39c4188444488681b4cacc49f4692dc478cb7d49fbda4a169234d906577

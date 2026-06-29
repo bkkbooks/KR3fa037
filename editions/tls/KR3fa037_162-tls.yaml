@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/162
+seq: 162
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 門東執法左稱名上相迤東次相迎次將北東居上將內屏四數列前楹中央五帝座惟眞正北微東一幸臣太子人官星各一虎賁依序向西循屏東謁者一星參東列三以數巳含北屬九卿三數蒞東依次將卻南偏北瞻折節五諸侯郎位之旋十五儔郎將一星東北駐上垣俱向半南求
+  hash: sha256:05fb92b6c0150384f8d903a0fec9ef49632a25b32c5d336dbfb52223cdb77dd9
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:bc7547d416aac1623627e0ad7b9b324a74a0424e40dfd46aafd8cfbad1e054a0

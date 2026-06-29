@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 之人立卽叅革懲處以嚴考核而期妥速所有臣等擬辦緣由是否有當伏候皇上訓示遵行謹奏請旨道光二十二年七月初一日具奏奉旨依議又奉硃筆圈出管理欽天監事務宗室敬徵為總裁監正周餘慶左監副高煜為副總裁欽此
+  hash: sha256:0d5564b06ea47bc60d602e86a8e88574e23be6e04fe6bc58b1c1d4769a759628
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:3fdc20f52674983409d30321724f60d295d20584bfed3cb8b577c8a98c04da2d

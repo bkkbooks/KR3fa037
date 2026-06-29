@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/156
+seq: 156
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 天樞西北斗魁張璇次璣權序自詳再次玉衡居第五開陽當柄接搖光開陽東北輔星運相在衡南最近權魁下太尊中正座太陽守位卻南偏斗中天理四堪窺尊右天牢六數維勢四牢西方正式中垣內外步無遺
+  hash: sha256:c474452ed5d1c4848d9aef9c2ac367b7c5d8cbe51e82dd94a92aabe5b84c491a
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:a11bf298800dac9d63ae6b8e16cda58b925aefee85092226e68a7778c40158ad

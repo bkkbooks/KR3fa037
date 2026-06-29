@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/201
+seq: 201
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 虛宿兩星遙接略斜參虛宿為名距在南北指司非星兩顆司危亦二向東探正東司祿兩星橫司命雙星祿下呈天壘城依秦代北十三環曲宿南營列國迤南坎北區三星略折號離瑜瑜東敗臼南傾墜四數微張若仰盂天壘維東向好參哭星兩箇近城南哭東二數星名泣危宿之南位易探
+  hash: sha256:cf8e7065b92bfb5063775092925e2448c65a6540db1cb30b34e755dc89dc65bb
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:694c45569871e681ea37900597611a32532bbd667b2e9e55a4669c2600caf287

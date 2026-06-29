@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/146
+seq: 146
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 恆屋全圖
+  hash: sha256:bc826afb11becaf4e2d3b0a7d3c5b9f926ad8c1764b4b4b819450443c3f44318
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:724fd7f34793a4fac9a6cf2aecee37186bbe299a5de6269588e47ecb9ed73b3e

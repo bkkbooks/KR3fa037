@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/50
+seq: 50
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 經星彚考東西歲差考南北歲差考恆星隱見考恆星高卑考恆星行度考天漢界度考
+  hash: sha256:f1c6b1cd174bebdb913d431b8f64de7143eb797610d0bd038e6a3ff311f1443c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:7fd8c15a1b7b97f2b03679c72121e13a4f574eb6f21cfa0662307755327bc689

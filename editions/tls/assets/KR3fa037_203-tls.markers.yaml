@@ -1,0 +1,27 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/markers/203
+seq: 203
+markers:
+  front: []
+  body:
+  - {type: 'tls:seg', offset: 0, content: '', id: KR3fa037_tls_001-p94.s1}
+  - {type: line-break, offset: 0, content: '', id: KX_1_dup89, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: 'tls:seg', offset: 3, content: '', id: KR3fa037_tls_001-p94.s12}
+  - {type: line-break, offset: 3, content: '', id: KX_12_dup69, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: 'tls:seg', offset: 5, content: '', id: KR3fa037_tls_001-p94.s13}
+  - {type: line-break, offset: 5, content: '', id: KX_13_dup72, _xml_error: duplicate-id, _xml_original_id: KX_13}
+  - {type: 'tls:seg', offset: 19, content: '', id: KR3fa037_tls_001-p94.s14}
+  - {type: line-break, offset: 19, content: '', id: KX_14_dup73, _xml_error: duplicate-id, _xml_original_id: KX_14}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR3fa037_tls_001-p94.s15}
+  - {type: line-break, offset: 33, content: '', id: KX_15_dup75, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: 'tls:seg', offset: 47, content: '', id: KR3fa037_tls_001-p94.s16}
+  - {type: line-break, offset: 47, content: '', id: KX_16_dup74, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: 'tls:seg', offset: 61, content: '', id: KR3fa037_tls_001-p94.s17}
+  - {type: line-break, offset: 61, content: '', id: KX_17_dup72, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: 'tls:seg', offset: 75, content: '', id: KR3fa037_tls_001-p94.s18}
+  - {type: line-break, offset: 75, content: '', id: KX_18_dup68, _xml_error: duplicate-id, _xml_original_id: KX_18}
+  - {type: 'tls:seg', offset: 89, content: '', id: KR3fa037_tls_001-p94.s19}
+  - {type: line-break, offset: 89, content: '', id: KX_19_dup64, _xml_error: duplicate-id, _xml_original_id: KX_19}
+  - {type: 'tls:seg', offset: 103, content: '', id: KR3fa037_tls_001-p94.s20}
+  - {type: line-break, offset: 103, content: '', id: KX_20_dup8, _xml_error: duplicate-id, _xml_original_id: KX_20}
+  back: []
+hash: sha256:2ecd9f4305708e382bd39cf100629ac28f8f0a4dbeb0219079e8d9152f469d39

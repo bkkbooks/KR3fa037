@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 奏明定議現屈本年八月十五日月食臣等謹將新擬用數推算得時刻食分方位比較原推早見分秒另繕清單恭呈御覽臣等至期督率官生逐時考測再行據實具奏謹將數年考驗情形先行縷陳伏乞皇上聖鑒為此謹奏道光十八年八月十一日具奏奉旨依議欽此
+  hash: sha256:03861c5b1b8cfba394b1da6e711390c93c40e77293f8d6decf8cc326b9bf41c1
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:420be9593f4012ef974bfcb08af71c0ae071e0ae2928392ca8fa685f9bf6e5ca

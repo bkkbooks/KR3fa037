@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 道光二十五年七月初二是奉旨開載在事諸臣職名總裁管理欽天監事務經筵讀官前協辦大學士閱兵大臣戶臣部尚書鑲紅旗滿洲都統現任工部尚書總管內務府大臣宗室敬徵副總裁欽天監監正協理國子監算學事務臣周餘慶欽天監左監副臣高煜承修欽天監監正今陞太常寺少卿臣祥泰欽天監右監副臣陳啟盛分修欽天監夏官正臣杜熙齡欽天監秋官正臣閻信芳欽天監五官挈壺正臣司智領測候補國子監算學助教臣杜熙杰欽天監五官靈台郎臣趙化鵬欽天監博士臣郭照堃
+  hash: sha256:bb035fec5f6739a9059902f32a38e46e4eb4a4f15fb252a2c8775540270ba9e8
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:4a7055ea7862fdab720b56f650fbaa2f449f88bf156faf4bbe4304ef227b11e8

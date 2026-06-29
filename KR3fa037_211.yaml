@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/211
+seq: 211
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 壁宿東壁星當營室東以南為距數攸同北瞻天廄三微左南有雙星是土公雷電微東位列前星名霹靂五珠連再南雲雨星為四俱在梁東陳上邊壁宿東南向最遙五星鈇鑕還相要壁南火鳥星連十雖附南規象半昭
+  hash: sha256:ec567d61c6f347b5725450536078fb067f7285be1789ef7203e530137b37a1dd
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:75dc4805e5360e6673828e3233076b88775ce34e123692ddac36a05475c410af

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/1568
+seq: 1568
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定儀象考成績編卷三十一天漢赤道經緯度表一赤道北天漢界度
+  hash: sha256:5923c8e1c48cbcf46e1c75c98c9b7f7dd815e2e598a71d03b7e8b152ec90ec5c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:4d1d3880a15f452d3f62639b68700ff3e591a1e791b85404993a4932660413a2

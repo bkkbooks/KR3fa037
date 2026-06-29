@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/243
+seq: 243
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 鬼宿圖
+  hash: sha256:53f43a99ea7ef6a7e0cac8c41c3d7bf39b0b69758ce53e3ea87c46f430d7981c
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:dfb3a7d7430c7f50e64d474ee984d4a191db94c1662db3eac1b798659df81577

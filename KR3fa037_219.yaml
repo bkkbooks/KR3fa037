@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/219
+seq: 219
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 胃宿圖胃宿婁左三星胃宿名以西為距著晶瑩外屏正左天囷列十有三星近左更天廩囷東四舍修大陵胃北八星勾天船九泛陵東北尸水分投積一籌
+  hash: sha256:4e0f576986ffc3769ed0c1cddddba408bc86dc1b8e42c421d79c8383074df788
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:d27983bd70b9184eb2747f91a7e12c03afe3be399689e35418f2e066b987e4cd

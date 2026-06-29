@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/184
+seq: 184
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 箕宿圖箕宿尾東箕宿象其形天市東南列四星舌向西張當傳説距為西北本常經尾勾正北一名穅箕舌之西象簸揚南置杵星臨地近象因常隱不須詳
+  hash: sha256:7afdf393f042c42b43c026d497f310b7fa9236c9df1fd26ab44177de304bf9f2
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:07317db87ec8304f9f65efc1dea697b58ae021beb8ab31149d05a1ec2047dd7c

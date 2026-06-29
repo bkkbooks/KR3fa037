@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/160
+seq: 160
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 太微垣太微垣在勢東南勢北名台位列三東向少微斜四數長垣西向數同參文昌勾次上台平東列中台勢右明勢左下台皆兩級常陳七數斗南呈長垣南左是靈台其數為三左亦該左即明堂相對待常陳正下兩垣開門西執法右名宜上將居南次將隨次相後瞻為上相右垣五衛左如茲
+  hash: sha256:e9f1caf285d3b81aba3ec4b8eb43e781d21eb85b9941feab97cfde8c0e536828
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:b43f9723efd45c58bbdc3c8cccdaca6c678d035a6843e4ae328b4db22663e10f

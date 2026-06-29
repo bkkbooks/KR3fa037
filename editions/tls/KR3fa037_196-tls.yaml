@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/196
+seq: 196
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 女宿四星女宿對天桴堰北牛東向不殊距在四南應誌認北迤斜四是離珠敗瓜五數瓠瓜同再北天津九類弓七數扶筐天棓左四為奚仲界筐東女宿迤南列國臻越東一鄭兩周循周東趙二南齊一北列雙星並屬秦趙東楚魏各星單代列秦東兩數看代右魏東三角似南燕東晉北為韓
+  hash: sha256:156202facc7fa6f87059d4fc61059bac0d6a58ac13a3dc6a969e8daec26a3b81
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:3d881175e9be82202c2e3fa8c98f0f194967a8467481277370d826e6441fe5c2

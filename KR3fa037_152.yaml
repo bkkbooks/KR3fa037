@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/152
+seq: 152
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 紫微垣圖紫微垣此微垣衛應庭闈北極珠聯五座依二是帝星光最赫一為太子亦呈輝庶子居三四后宮五名北極象攸祟北辰之位無星座近著勾陳兩界中六數勾連曲折陳大星近極體惟真天皇大帝勾陳裹天柱稀疏五數臻柱南御女四斜方柱史之南女史廂南列尚書分五位迤西六足是天牀
+  hash: sha256:0fe550ccdc33e05e09732b91eab5f7da4d7e6f591b2ec29947f86928622a2732
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:d0e335c7faa98ce35bfc4030e2684b46357c9353f348676f0c32e2a982151b93

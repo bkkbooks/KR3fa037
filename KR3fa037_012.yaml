@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 旨道光二十二年六月二十六日具奏奉旨依議欽此
+  hash: sha256:e62d1cc81165165bd8e2353c8e00c8c021e720f4d876f8b3466e07dabc5bc60b
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:c637776033e663c15b7065a56df1510d28b44c530340458070a3dad2d32ce2ad

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/116
+seq: 116
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 杵三星外增二星黃道在亥宮赤道在亥子宮臼四星外增八星黃道在亥宮赤道在亥子宮車府七星外增二十星黃道在戍亥宮赤道在亥子宮造殳五星外增五星黃道在戍宮赤道在亥子宮天鈎九星外增十八星黃道在酉戍亥宮赤道在亥子宮右共十座五十星外增七十八星室宿室突二星外增七星黃道在戍亥宮赤道在亥宮離宮六星附室宿為一座外增八星黃道在戍亥宮赤道在亥宮螣蛇二十二星外增十九星黃道在戍亥宮赤道在戍亥子宮雷電六星外增八星黃道在戍亥宮赤道在亥宮土公吏二星黃道赤道俱在亥宮壘壁陳十二星外增八星黃道在亥子宮赤道在戍亥子宮
+  hash: sha256:ed43cb6cce1945527e1f55428fb88def48231ed2c39f07663cb1b5f2bd95fb7a
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:2847f560a29fbeaca4c37ca7e68e7ffb555dbd62bb1bda1f18674fb61b37e1f5

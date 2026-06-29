@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/231
+seq: 231
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 參宿圖
+  hash: sha256:871b24b9993ac2c41c0434041e3133480f435db7cd28fe2f6025dc206de8b315
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:3b6e564f58eff9347bb92041b3468c76928912fe79c7b2fffd4a8ac6eeca8e05

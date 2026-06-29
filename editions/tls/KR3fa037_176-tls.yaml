@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/176
+seq: 176
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 房宿圖房宿氐東房宿四偏南距亦中南四直參兩箇鈎鈴房左附一珠鍵閉北東舍東西咸各四星披房北還應左右窺罰近西咸三數是上當梁楚兩是歧西咸勾下日星單氐宿東南最勿看更向房西天輻左迤南認取兩從官
+  hash: sha256:73f2b4f048bd268042b4dd497ec2d1db9c9267e4da6e7f3040d700591d0040c6
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:fa10d712dd018f22a2ae129e3f576fa6d04a996eeaede70406f3c46f80eaa3a8

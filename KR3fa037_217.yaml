@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/217
+seq: 217
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 婁宿圖婁宿奎宿微南向徂東三星婁宿距為中北迤天大將軍是十一星聯狀似弓左右更居宿兩傍東西各五數堪詳天倉六數穿天溷天庾三星列左廂
+  hash: sha256:2ffa3a1d55cbaf3fb05efd3a9bf3d30c541e19cfc49aa24aca680c60053df2ed
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:f35c621621e26add6762267f5eeaefe2021430e6c198e8d0edee760bdc946454

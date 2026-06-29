@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/188
+seq: 188
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 斗宿斗宿依稀北斗形衡中缺一六珠熒箕之東北當東海正界魁衡是距星斗西天籥八星圖南海魚星兩界間東海迤東天辨是徐南九顆折三彎建星曲六辨南迎建左天雞兩直門兩狗建南俱斗右四星狗國又東傾農丈人居斗下右龜星十一丈人前龜東三數天淵是半為塵蒙象未全
+  hash: sha256:e70373061691fe693493b5fe58ddaac530d1d19a87b0737857bd9684c5f836d1
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:1f6da25322012a95244e37d6d1d3cf725186ce05b87ec3cf136c562e1449bd64

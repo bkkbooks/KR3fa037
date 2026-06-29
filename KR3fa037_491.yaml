@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/491
+seq: 491
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 欽定儀象考成績編卷九恆星黃道經緯度表六黃道實沈宮附赤道經緯度附赤道經緯歲差
+  hash: sha256:2ae49f0426721e614501c8f563d1027d4329b211effe1fb9f088567dc0ffb4a6
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:1c8f1021e0e98ffa3f49ad631567f505ab22b4c19d71db5c2ab1105e7b61a911

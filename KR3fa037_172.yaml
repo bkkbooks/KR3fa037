@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/172
+seq: 172
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 亢宿圖亢宿角東亢宿四星符距在中南象似弧大角北瞻明一座攝提左右各三珠亢下橫連七折威陽門雙列直南扉頓頑兩箇門東置車騎諸星向氐歸
+  hash: sha256:0a9a606e1268ff976fcf5f358479e0f581505cc5238bf9262e0e9120608d6150
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:ded868fc70182c94084c0173b14632222c22aef43ad39e16d7455669515f4aaf

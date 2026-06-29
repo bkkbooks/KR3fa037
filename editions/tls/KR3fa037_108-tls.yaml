@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/108
+seq: 108
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 右共二座五星外增十一星尾宿尾宿九星外增四星黃道赤道俱在寅宮神宮一星附尾宿為一座黃道赤道俱在寅宮天江四星外增十一星黃道赤道俱在寅宮傳説一星黃道赤道俱在寅宮魚一星黃道赤道俱在寅宮龜五星黃道赤道俱在寅宮右共五座二十一星外增十五星箕宿箕宿四星黃道赤道俱在丑寅宮穅一星外增一星黃道赤道俱在寅宮杵三星外增一星黃道赤道俱在寅宮右共三座八星外增二星斗宿斗宿六星外增五星黃道赤道俱在丑寅宮天籥八星外增四星黃道赤道俱在寅宮天弁九星外增六星黃道赤道俱在丑宮
+  hash: sha256:dfb73bbd6ad300ac318f788cfce808e7ea95e6ba10b5bb5f12785ae5266fbd92
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:1275fe46ec0a3e4c34a20b3e52011b50b19199e60fabba00ad3622946d5f761d

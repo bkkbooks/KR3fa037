@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/182
+seq: 182
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尾宿圖尾宿尾蒞心南向徂東九星勾折距西中西南折處神宮附傳說岐勾左畔充勾東北視一星魚北有天江四數居江指尾中當宋下龜星不見象非虛
+  hash: sha256:eddc687227ba69e8f17927b39c260329f0d3befbef8eff31baad01cee8a5e389
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:fe34bc7ee8661cdb2d6c0f8e42910d10350bb1014af28297e842f4bf7198ba9d

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa037/tls/v1/juan/239
+seq: 239
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 井星參東向北八星存西北先將井宿論水府四星鄰井石井東三數是天樽一珠積水北河三五位諸侯又在南南有積薪樽左一鉞星附距一珠含井前水位四居東四瀆居西數亦同位下南河三數具闕邱瀆下兩星沖井南厠左一天狼軍市狼南六數襄市內野雞星一數九星弧矢市南張
+  hash: sha256:d1e22f0bd9df42b902ab11abf1b425fcb6f4d59233967cf46b5f72c93e3046d5
+metadata:
+  title: 欽定儀象考成續編
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa037.xml
+hash: sha256:059922371a10a8f24abb1c7808cbc46722f1893d6e47df26cebefeb82db62c4e
