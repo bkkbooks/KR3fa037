@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 測恆星黃亦道經緯度列表並紀各星座總數實歷黃赤道各宮以備檢查云
-  hash: sha256:35cbd53c06e0222404bf4e32c22986d0fdd351d1d70820e0ad5d95ac375cbd0e
+  text: 測恒星黃亦道經緯度列表並紀各星座總數實歷黃赤道各宮以備檢查云
+  hash: sha256:75613bf4ff9a3a2def910bd908460a6a3b7001edde87ed1ef8eee2835feed2fb
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:b962a1858cab260854e4387da272d1c9ec42f888d8272f5b6e0fdf48d1774476
+hash: sha256:7601a8450241af2b962c431239a415ecce1246a18e9962de2c6d6bb9fe132e20

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 翼宿張宿之東翼宿繁太微右衛向南看明堂正下重相疊草二星形未易觀南北星皆五數充中如張六距攸同接連上下之旋處各又三星象最豐
-  hash: sha256:2bf2d1dcbf6f960dc24092d2dc0eecdf2ea3f20b4053a600e4fa3b52ab4754bc
+  text: 翼宿張宿之東翼宿繁太微右衛向南看明堂正下重相疊廿二星形未易觀南北星皆五數充中如張六距攸同接連上下之旋處各又三星象最豐
+  hash: sha256:87ef2fad65fcf67d9b6ba79cd31b95e57870c5b6640f3be82aa78dd6f556142a
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:0bef62ad52340ce9c8254534e970a5d2e589d05b60a7cf0f0ff76da996b3948a
+hash: sha256:731968dc049f397e684c8c3cfc1b99612221376521c00aa327d69c983beb3a4c

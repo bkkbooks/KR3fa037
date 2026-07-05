@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 柳宿外廚北近鬼之前兩界之中略左偏距是西星名柳宿向南勾曲八星連鬼宿之東列酒旗向當柳宿北東基軒轅略右須詳認旗是三星向左披
-  hash: sha256:f0895fafddd44615d1331b9453ed83d44a002880295e0da5b3ca771384b4a52c
+  text: 柳宿外廚北近鬼之前兩界之中畧左偏距是西星名柳宿向南勾曲八星連鬼宿之東列酒旗向當柳宿北東基軒轅畧右須詳認旗是三星向左披
+  hash: sha256:2b74c0fb6cfd35a46d0916fd6eecd36434cacfb6e40d50f5010a04057a9f0543
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:06ca99b70063ddc343757738589f388a8b14ec1f08f8d1cea906e629a59cb237
+hash: sha256:e88259554e70aa428bd1e1c2455d10b90073a09f59f3bd057cea09ba28535f99
