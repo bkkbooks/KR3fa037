@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 卷一經星彚考卷二恒星總紀卷三星圖步天歌卷四恒星黃道經緯度表一卷五恒星黃道經緯度表二卷六恒星黃道經緯度表三卷七恒星黃道經緯度表四卷八恒星黃道經緯度表五卷九
-  hash: sha256:6532ad5d09723628a38483038f60aba3b65afa943d18d663e7cfa7cb98ba0642
+  text: 卷一經星彚考卷二恆星總紀卷三星圖步天歌卷四恆星黃道經緯度表一卷五恆星黃道經緯度表二卷六恆星黃道經緯度表三卷七恆星黃道經緯度表四卷八恆星黃道經緯度表五卷九
+  hash: sha256:43c9c290fee3ee75717884766f4d56593cb8d4521e318fa793f0bc2fb9f79131
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:8330a12ad681dc8bd8763dbe003800c212d5140b69dc4c27bcc655bdc0431bd0
+hash: sha256:422cd635194d3d087791d1fa3dde46aaae453ebb89b3c2967a1dce48dd3fd10c

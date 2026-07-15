@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 過司怪水府度四凟闕邱經弧矢東五星天狗南二星至天社當鶉火之次而沒此測仰觀之象皆與儀象考成所立天漢各界表卷度數相合於是點貫成圖逐度量取每遇曲折更晰以分立法反復推求以期悉符懸象仍按黃道南北及赤道南北分註四表用備仰觀者所取證焉
-  hash: sha256:58ac8c106412b8511d97d00d47373f2e2c32a0ba7981ab44ea2c4dc10a79a5ee
+  text: 過司怪水府度四瀆闕邱經弧矢東五星天狗南二星至天社當鶉火之次而沒此測仰觀之象皆與儀象考成所立天漢各界表卷度數相合於是點貫成圖逐度量取每遇曲折更晰以分立法反復推求以期悉符懸象仍按黃道南北及赤道南北分注四表用備仰觀者所取證焉
+  hash: sha256:dfbadb36f54e1b97ac0a9dab0d852b96f6a5c23202cb7ec6cd9de8bccdbd52d3
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:13604caa85d3f4483d03e8ae1b397f1c875645a11a69b038ce398540ed65fbc8
+hash: sha256:d2d084eb9ca3f4a7962e622c6ae109c26c595aa13f302e8d32c6e3d02888ecab

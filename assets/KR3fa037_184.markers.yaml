@@ -13,7 +13,8 @@ markers:
   - {type: line-break, offset: 19, content: '', id: KX_14_dup69, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 33, content: '', id: KR3fa037_tls_001-p89.s15}
   - {type: line-break, offset: 33, content: '', id: KX_15_dup71, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: substitution, offset: 39, original: 穅, replacement: 粳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17803}}
   - {type: 'tls:seg', offset: 47, content: '', id: KR3fa037_tls_001-p89.s16}
   - {type: line-break, offset: 47, content: '', id: KX_16_dup70, _xml_error: duplicate-id, _xml_original_id: KX_16}
   back: []
-hash: sha256:dd8fc3c67623d7d1b796b003d3251d747ac8a6f38d8bfa4415e9e93d7271efc4
+hash: sha256:420c69a06ec3221a479a8f64b7a12f9fb00a4ae9a9d6921409ad5e8ec1f629be

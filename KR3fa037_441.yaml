@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 恒星黃道經緯度表五黃道大梁宮附赤道經緯度附赤道經緯歲差
-  hash: sha256:2504c5814068fbd7f5c5ce1a5d3bdbe12e880bf389487feaafb7250ae447283f
+  text: 恆星黃道經緯度表五黃道大梁宮附赤道經緯度附赤道經緯歲差
+  hash: sha256:d63b87ac900488d2ca1309f10710bc4ae4223824f445ebb1b414fe855058b240
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:e13bb57090c114ae32cc651483fb7bc92ce2f388649c0e771d458881776d5fa3
+hash: sha256:9e6a28b904915adabbdc335f9a9c39ca0eaf0fe8df1f2c92baae3ca5387802e1

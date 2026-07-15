@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 箕宿圖箕宿尾東箕宿象其形天市東南列四星舌向西張當傳説距為西北本常經尾勾正北一名穅箕舌之西象簸揚南置杵星臨地近象因常隱不須詳
-  hash: sha256:7afdf393f042c42b43c026d497f310b7fa9236c9df1fd26ab44177de304bf9f2
+  text: 箕宿圖箕宿尾東箕宿象其形天市東南列四星舌向西張當傳説距為西北本常經尾勾正北一名粳箕舌之西象簸揚南置杵星臨地近象因常隱不須詳
+  hash: sha256:b5e7905951052782d14bf884e2b84e7aa3683b839c233e139e1d83b729fc5d80
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:07317db87ec8304f9f65efc1dea697b58ae021beb8ab31149d05a1ec2047dd7c
+hash: sha256:82b84d76507ac52d312aedb2628d28637bb4dda50c8dfd3e140eb52fd89c64dc

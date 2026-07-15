@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 恒星赤道經緯度表三卷十九恒星赤道經緯度表四卷二十恒星赤道經緯度表五卷二十一恒星赤道經緯度表六卷二十二恒星赤道經緯度表七卷二十三恒星赤道經緯度表八卷二十四恒星赤道經緯度表九卷二十五恒星赤道經緯度表十卷二十六恒星赤道經緯度表十一卷二十七
-  hash: sha256:b43ed8c52d1e76c96ebc706e6757e19c2f70df19f4a43a560246cd6689fa1552
+  text: 恆星赤道經緯度表三卷十九恆星赤道經緯度表四卷二十恆星赤道經緯度表五卷二十一恆星赤道經緯度表六卷二十二恆星赤道經緯度表七卷二十三恆星赤道經緯度表八卷二十四恆星赤道經緯度表九卷二十五恆星赤道經緯度表十卷二十六恆星赤道經緯度表十一卷二十七
+  hash: sha256:72ecd087edf12b69a9adb2d1fcdd7ea462350dffcb13045fcf63c72a3f7a08d5
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:ae9e8af0b3b23a7ffb65e651a702335bf7ae639c1ef55d0b04cb1f5a0b7a42ca
+hash: sha256:54d20746a20e6d7571e9323ed7abfe734449a80d6e49e699a5d6e9fdae622b0f

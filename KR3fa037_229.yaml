@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 觜宿天關正下宿名觜參宿之巔界兩岐距是北星三緊簇北東司怪四堪窺天高司怪夾天關共列諸王畧次班北列座旗維數九五車東北疊三彎
-  hash: sha256:818ee526e331f911c99c90293e3345be3bf685e835fb3c3bfc0f1fd541ad9487
+  text: 觜宿天關正下宿名觜參宿之巔界兩岐距是北星三緊簇北東司怪四堪窺天高司怪夾天關共列諸王略次班北列座旗維數九五車東北疊三彎
+  hash: sha256:e9b583b48929ff5e8d925005e806dc01c1157f83a53055925762a707b523ed91
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:db362027a5745a6134b626e3b61f0bf71c4908c730324034c5cca7db5a6bef78
+hash: sha256:dad659106c9a2d2058569ac6fb2decd30949f62b3a9f696587d4be9229baf44c

@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 又西趙魏左垣襄廿二交環兩衛牆帝座一星居正位一侯東列近中央座西宦者四屏營西有斛星四角平以次斗星為數五迤南列肆兩星橫侯左迤南序好循兩星宗正四宗人宗星惟二齊南蒞屠肆微西兩數臻帛度雙星屠肆前楚南車肆二星連市樓六箇依南海天市垣星步己全
-  hash: sha256:57b20043ea00e390d51de4cd04500f359187733bd9cb2c8da9bf642fed3a2924
+  text: 又西趙魏左垣襄草二交環兩衛牆帝座一星居正位一侯東列近中央座西宦者四屏營西有斛星四角平以次斗星為數五迤南列肆兩星橫侯左迤南序好循兩星宗正四宗人宗星惟二齊南蒞屠肆微西兩數臻帛度雙星屠肆前楚南車肆二星連市樓六箇依南海天市垣星步己全
+  hash: sha256:e3ebcb1c997a90ec63b80f1723f79e6e2a398577dc44a633034901c73aaa1ebf
 metadata:
   title: 欽定儀象考成續編
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fa037.xml
-hash: sha256:233bf41a4624079b3c316b232ce0d8d02c0fd474ebe7f8e478abab6c33de8c41
+hash: sha256:6aa74923def82ddc2efcf648e80ce43ead8664b6506f07c973f423faa53e7a8f
